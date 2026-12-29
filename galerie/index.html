@@ -467,6 +467,9 @@ body{
     #070706;
 }
 
+
+.detail-photo{margin:0;padding:10px;border:1px solid rgba(200,165,80,.7);background:rgba(0,0,0,.65)}
+.detail-photo figcaption{padding:12px 4px 4px;color:#e7ce88;text-align:center;font:14px Georgia,serif}
 </style>
 
 <style id="global-nav-style">
@@ -644,12 +647,14 @@ function renderDetail(o){
           ${details.length ? `
             <div class="detail-photos">
               ${details.map(photo => `
-                <img
+                <figure class="detail-photo"><img
                   src="${esc(photo)}"
                   alt="Détail de ${esc(o.titre)}"
                  onclick="ouvrirLightbox(this.src)"
                 >
-              `).join("")}
+              
+<figcaption>Détail de ${esc(o.titre || "l’œuvre")}</figcaption></figure>
+`).join("")}
             </div>
           ` : ""}
         </div>
