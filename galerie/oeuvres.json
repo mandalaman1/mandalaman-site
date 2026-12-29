@@ -30,5 +30,17 @@
     ],
     "description": "",
     "slug": "lunaison"
+  },
+  {
+    "titre": "Monotype",
+    "dimensions": "21 × 26 cm",
+    "technique": "Monotype sur carton bois et acrylique",
+    "prix": "70 €",
+    "vendu": false,
+    "slug": "monotype",
+    "photo_principale": "oeuvres/Monotype/P1010254.JPG",
+    "photos_details": [
+      "oeuvres/Monotype/P1010256.JPG"
+    ]
   }
 ]
