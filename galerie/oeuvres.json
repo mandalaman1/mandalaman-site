@@ -30,5 +30,29 @@
     ],
     "description": "",
     "slug": "lunaison"
+  },
+  {
+    "titre": "Monotype",
+    "dimensions": "21 × 26 cm",
+    "technique": "Monotype sur carton bois et acrylique",
+    "prix": "70 €",
+    "vendu": false,
+    "slug": "monotype",
+    "photo_principale": "oeuvres/Monotype%20-%20monotype%20sur%20%27carton%20bois%27%20%2B%20acrylqiue%20-%2021X26%20-%2070%E2%82%AC/P1010254.JPG",
+    "photos_details": [
+      "oeuvres/Monotype%20-%20monotype%20sur%20%27carton%20bois%27%20%2B%20acrylqiue%20-%2021X26%20-%2070%E2%82%AC/P1010256.JPG"
+    ]
+  },
+  {
+    "titre": "Vestige",
+    "dimensions": "22 × 44 cm",
+    "technique": "Peinture relief sur bois flotté",
+    "prix": "50 €",
+    "vendu": false,
+    "slug": "vestige",
+    "photo_principale": "oeuvres/Vestige%20-%20Peinture%20releif%20sur%20bois%20flott%C3%A9%20-%2022X44%20-%2050%E2%82%AC/P1010317.JPG",
+    "photos_details": [
+      "oeuvres/Vestige%20-%20Peinture%20releif%20sur%20bois%20flott%C3%A9%20-%2022X44%20-%2050%E2%82%AC/P1010318.JPG"
+    ]
   }
 ]
